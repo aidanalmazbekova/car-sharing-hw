@@ -1,8 +1,16 @@
 package kg.megalab.carsharing.service;
 
+import kg.megalab.carsharing.model.dto.AdDto;
+import kg.megalab.carsharing.model.entity.Car;
+
+import java.util.List;
+
 public interface CarService {
-        /*
-    интерфейс для реализации бизнес логики связанной с машинами
-    расписать методы для обращения из контроллера
-    */
+
+    Car createCar(AdDto dto);
+
+    List<Car> getAllCars();
+
+    Car getCarById(Long id);
+
 }

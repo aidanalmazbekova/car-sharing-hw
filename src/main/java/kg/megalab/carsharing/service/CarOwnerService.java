@@ -1,8 +1,16 @@
 package kg.megalab.carsharing.service;
 
+import kg.megalab.carsharing.model.dto.CreateCarOwnerDto;
+import kg.megalab.carsharing.model.entity.CarOwner;
+
+import java.util.List;
+
 public interface CarOwnerService {
-    /*
-    интерфейс для реализации бизнес логики связанной с владельцми
-    расписать методы для обращения из контроллера
-    */
+
+    CarOwner createCarOwner(CreateCarOwnerDto dto);
+
+    List<CarOwner> getAllCarOwners();
+
+    CarOwner getCarOwnerById(Long id);
+
 }
