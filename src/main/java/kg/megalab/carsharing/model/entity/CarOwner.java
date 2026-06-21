@@ -1,5 +1,6 @@
 package kg.megalab.carsharing.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -21,6 +22,7 @@ public class CarOwner {
     private String mail;
     private String phoneNumber;
     @OneToMany(mappedBy = "carOwner")
+    @JsonIgnore
     private List<Car> cars;
 
     public CarOwner(String name, String mail, String phoneNumber) {
